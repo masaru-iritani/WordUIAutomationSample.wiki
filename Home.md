@@ -1,10 +1,10 @@
-This document shares the basic information about UIA I have. Please feel free to correct me by [creating a new issue](https://github.com/masaru-iritani/WordUIAutomationSample/issues).
+This document shares the basic information about UIA I have. Please feel free to correct me by [creating a new issue](https://github.com/masaru-iritani/WordUIAutomationSample/issues). This document is published under [CC0](https://github.com/masaru-iritani/WordUIAutomationSample/blob/main/LICENSE.txt).
 
 ## UI Automation (UIA)
 
-UIA is a set of APIs to access UI elements in Windows applications. UIA is used by screen readers and other assistive technologies to provide information about UI elements to users with disabilities. It can be also used by other applications to access UI elements programmatically.
+[UI Automation](https://learn.microsoft.com/en-us/windows/win32/winauto/entry-uiauto-win32) (UIA) is a set of APIs to access UI elements in Windows applications. UIA is used by screen readers and other assistive technologies to provide information about UI elements to users with disabilities. It can be also used by other applications to access UI elements programmatically.
 
-This example demonstrates how to utilize UIA APIs to extract texts from a Word window.
+This sample project (`WordUIAutomationSample`) demonstrates how to utilize UIA APIs to extract texts from a Word window.
 
 ## Provider and Client
 
